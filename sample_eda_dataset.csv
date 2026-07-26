@@ -1,0 +1,11 @@
+Complaint_ID,Product,Severity,Status,Region,Resolution_Days,Cost,Satisfaction
+C001,Product A,High,Open,North,5,1200,3
+C002,Product B,Medium,Closed,South,2,500,5
+C003,Product C,High,Open,East,8,2100,2
+C004,Product A,Low,Closed,West,1,300,5
+C005,Product B,Medium,Open,North,4,900,4
+C006,Product C,High,Open,South,7,1800,1
+C007,Product A,Low,Closed,East,2,450,5
+C008,Product B,High,Open,West,9,2500,2
+C009,Product C,Medium,Closed,North,3,700,4
+C010,Product A,High,Open,South,6,1600,3
